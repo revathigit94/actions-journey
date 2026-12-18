@@ -1,0 +1,13 @@
+name: inspect
+on: push
+jobs: 
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+    - name: test
+      uses: actions/checkout@v4
+    - name: list fiules
+      run: ls -lrt
+
+
+  
